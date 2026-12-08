@@ -2,8 +2,9 @@
 // @id              taskbar-hotkey-toggle
 // @name            Taskbar Hotkey Toggle
 // @description     Hotkey-controlled taskbar hide with previous-state startup and timed reveal
-// @version         4.1.0
+// @version         1.0.0
 // @author          Nick
+// @github          https://github.com/Talos-Sentries101
 // @include         explorer.exe
 // @compilerOptions -luser32 -lshell32
 // ==/WindhawkMod==
